@@ -1,0 +1,16 @@
+{
+  "name": "nova-social-backend",
+  "version": "1.0.0",
+  "description": "Standalone backend for the Nova Social Minecraft mod. Handles friends, requests, and messages between players regardless of which Minecraft server they're on.",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
